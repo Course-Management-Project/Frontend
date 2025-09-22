@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/(.*)",
+            "destination": "https://course.trieuvikhang.site/api/$1"
+        }
+    ]
+}

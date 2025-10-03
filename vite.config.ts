@@ -11,11 +11,17 @@ export default defineConfig({
     },
     server: {
         port: 3001,
+        host: "0.0.0.0", // cho phép external access khi dev
         proxy: {
             '/api': {
                 target: 'https://course.trieuvikhang.site/',
                 changeOrigin: true,
             },
         },
+    },
+    preview: {
+        port: 3000,
+        host: "0.0.0.0",
+        allowedHosts: ["*"] // 👈 cho phép Render host
     },
 })
